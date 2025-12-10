@@ -42,7 +42,7 @@ return {
 					local hostname = handle:read("*l")
 					handle:close()
 
-					if hostname ==# "josefs-t14s" then
+					if hostname ~= "josefs-t14s" then
 						if not vim.g.telescope_cwd_only then
 							require("telescope.builtin").oldfiles()
 						else
