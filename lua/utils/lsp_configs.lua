@@ -49,11 +49,22 @@ configs["rust_analyzer"] = {
 }
 
 -- Clangd has some issue with inline text...
-configs["clangd"] = {
-	capabilities = capabilities,
-	on_attach = server_attach.on_attach,
-	inlay_hints = { enabled = false },
-	document_highlight = { enabled = true },
-}
+if os.getenv("CLAVIA") == "true" then
+	configs["clangd"] = {
+		cmd = {"/opt/clang/bin/clangd"},
+		capabilities = capabilities,
+		on_attach = server_attach.on_attach,
+		inlay_hints = { enabled = false },
+		document_highlight = { enabled = true },
+	}
+else
+	configs["clangd"] = {
+		capabilities = capabilities,
+		on_attach = server_attach.on_attach,
+		inlay_hints = { enabled = false },
+		document_highlight = { enabled = true },
+	}
+end
+
 
 return configs

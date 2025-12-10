@@ -1,6 +1,7 @@
 return {
 	{
 		"stevearc/overseer.nvim",
+		enabled = false,
 		dependencies = {
 			"akinsho/toggleterm.nvim",
 		},

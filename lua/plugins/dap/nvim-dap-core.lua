@@ -4,6 +4,7 @@ local rust_find_target = require("utils.rust_find_target")
 return {
 	{
 		"mfussenegger/nvim-dap",
+		enabled = false,
 		dependencies = {
 			"theHamsta/nvim-dap-virtual-text",
 			"nvim-telescope/telescope.nvim",
@@ -55,6 +56,7 @@ return {
 	},
 	{
 		"abayomi185/nvim-dap-probe-rs",
+		enabled = false,
 		config = function()
 			require("dap-probe-rs").setup()
 		end,

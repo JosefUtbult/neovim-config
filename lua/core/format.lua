@@ -7,7 +7,6 @@ vim.opt.cursorline = false
 vim.opt.autoread = true
 
 -- Use hybrid line numbering
-vim.wo.relativenumber = true
 vim.wo.number = true
 
 -- Make search case in-sensitive, if not explicitly searching for upper case
