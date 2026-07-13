@@ -35,19 +35,24 @@ return {
 				silent = true,
 			},
 			{
+				"<leader>af",
+				function()
+					vim.g.telescope_cwd_only = not vim.g.telescope_cwd_only
+					if vim.g.telescope_cwd_only then
+					  print("Telescope CWD only enabled")
+					else
+					  print("Telescope CWD only disabled")
+					end
+				end,
+				desc = "Toggle Telescope CWD only"
+			},
+			{
 				"<leader>fd",
 				function()
-					-- Super hack. For some reason, oldfiles is super slow on my t14s. Is it a Linux or an Arch problem?
-					local handle = io.popen("uname -n")
-					local hostname = handle:read("*l")
-					handle:close()
-
-					if hostname ~= "josefs-t14s" then
-						if not vim.g.telescope_cwd_only then
-							require("telescope.builtin").oldfiles()
-						else
-							require("telescope.builtin").oldfiles({ cwd_only = true })
-						end
+					if not vim.g.telescope_cwd_only then
+						require("telescope.builtin").oldfiles()
+					else
+						require("telescope.builtin").oldfiles({ cwd_only = true })
 					end
 				end,
 				desc = "Search previously open files",

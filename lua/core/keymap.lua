@@ -70,3 +70,9 @@ vim.keymap.set("n", "yl", function()
 	vim.fn.setreg('+', text)
 	print("Yanked: " .. text)
 end, { noremap = true, silent = true })
+
+-- Go to next diagnostic
+vim.keymap.set("n", "]d", vim.diagnostic.goto_next, { desc = "Next diagnostic" })
+
+-- Go to previous diagnostic
+vim.keymap.set("n", "[d", vim.diagnostic.goto_prev, { desc = "Prev diagnostic" })

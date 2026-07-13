@@ -20,6 +20,7 @@ require("core.folding")
 require("core.autoread")
 require("core.commands")
 require("core.icons")
+require("core.i3wm")
 
 -- require("vim-options")
 require("lazy").setup("plugins")

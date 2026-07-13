@@ -14,3 +14,5 @@ TODO
 titrations
 Thermochemistry
 DrawRow
+setup_pins
+interrupt_trace_setup
