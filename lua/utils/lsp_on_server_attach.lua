@@ -28,7 +28,7 @@ function M.on_attach(client, bufnr)
 	)
 
 	-- Enable inline hints when the server attaches to a buffer
-	if client.supports_method("textDocument/inlayHint") and not vim.tbl_contains(ignore_inline_text, client.name) then
+	if client:supports_method("textDocument/inlayHint") and not vim.tbl_contains(ignore_inline_text, client.name) then
 		vim.lsp.inlay_hint.enable(true)
 		-- Toggle inline hints
 		vim.keymap.set("n", "<leader>an", function()
@@ -43,7 +43,7 @@ function M.on_attach(client, bufnr)
 	end
 
 	-- Enable virtual text diagnostics when the server attaches to a buffer
-	if client.supports_method("textDocument/publishDiagnostics") then
+	if client:supports_method("textDocument/publishDiagnostics") then
 		local isLspDiagnosticsVisible = true
 		vim.keymap.set("n", "<leader>ax", function()
 			-- Some LSPs doesn't support is_enabled
@@ -68,6 +68,38 @@ function M.on_attach(client, bufnr)
 				end
 			end
 		end, { desc = "Toggle virtual text diagnostics", buffer = bufnr })
+	end
+
+	if client.name == "clangd" then
+		vim.api.nvim_buf_create_user_command(bufnr, "LspClangdSwitchSourceHeader", function()
+			client:request(
+				"textDocument/switchSourceHeader",
+				vim.lsp.util.make_text_document_params(bufnr),
+				function(err, result)
+					if err then
+						vim.notify(err.message, vim.log.levels.ERROR)
+						return
+					end
+
+					if not result then
+						vim.notify("No corresponding source/header found", vim.log.levels.WARN)
+						return
+					end
+
+					vim.cmd.edit(vim.uri_to_fname(result))
+				end,
+				bufnr
+			)
+		end, {
+			desc = "Switch between source and header",
+		})
+
+		vim.keymap.set(
+			"n",
+			"<leader>cc",
+			"<cmd>LspClangdSwitchSourceHeader<CR>",
+			{ buffer = bufnr, desc = "Switch source/header" }
+		)
 	end
 end
 

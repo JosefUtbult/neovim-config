@@ -54,7 +54,7 @@ if os.getenv("CLAVIA") == "true" then
 		cmd = {"/opt/clang/bin/clangd"},
 		capabilities = capabilities,
 		on_attach = server_attach.on_attach,
-		inlay_hints = { enabled = false },
+		inlay_hints = { enabled = true },
 		document_highlight = { enabled = true },
 	}
 else

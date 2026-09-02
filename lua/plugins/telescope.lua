@@ -17,7 +17,7 @@ return {
 	{
 		"nvim-telescope/telescope.nvim",
 		cmd = "Telescope",
-		tag = "0.1.5",
+		tag = "v0.2.2",
 		dependencies = {
 			"andrew-george/telescope-themes",
 			"nvim-lua/plenary.nvim",

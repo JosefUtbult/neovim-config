@@ -11,6 +11,7 @@ return {
 
 			for server_name, opts in pairs(configs) do
 				vim.lsp.config(server_name, opts)
+				vim.lsp.enable(server_name)
 			end
 		end,
 	},
@@ -79,13 +80,7 @@ return {
 				end,
 				mode = "v",
 				desc = "Format visual buffer",
-			},
-			{
-				"<leader>cc",
-				"<CMD>ClangdSwitchSourceHeader<CR>",
-				mode = "n",
-				desc = "Switch between header and source file",
-			},
+			}
 		},
 		config = function()
 			require("conform").setup({
