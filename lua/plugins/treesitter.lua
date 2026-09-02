@@ -1,33 +1,36 @@
 return {
 	{
-    "nvim-treesitter/nvim-treesitter",
-    build = ":TSUpdate",
-    config = function () 
-			require('nvim-treesitter.configs').setup {
-				-- A list of parser names, or "all"
-				ensure_installed = {
-					"c",
-					"lua",
-					"rust",
-					"ruby",
-					"vim",
-					"html",
-					"markdown_inline",
-					"vimdoc",
-					"python",
-					"bash"
-				},
-				-- Install parsers synchronously (only applied to `ensure_installed`)
-				sync_install = false,
-				auto_install = true,
-				highlight = {
-					enable = true,
-				},
-				indent = {
-					enable = true,
-				},
-			}
-    end,
-	}
-}
+		"nvim-treesitter/nvim-treesitter",
+		branch = "main",
+		lazy = false,
+		build = ":TSUpdate",
 
+		config = function()
+			require("nvim-treesitter").install({
+				"c",
+				"cpp",
+				"lua",
+				"rust",
+				"ruby",
+				"vim",
+				"html",
+				"markdown_inline",
+				"vimdoc",
+				"python",
+				"bash",
+			})
+
+			vim.api.nvim_create_autocmd("FileType", {
+				callback = function(args)
+					-- Don't try to start Treesitter for filetypes
+					-- that don't have a parser installed.
+					local ok = pcall(vim.treesitter.start, args.buf)
+
+					if not ok then
+						return
+					end
+				end,
+			})
+		end,
+	},
+}

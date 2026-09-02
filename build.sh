@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Install tree-sitter
+cargo install tree-sitter-cli --locked
+
 # Create a folder to store the vscode debug adapter in $HOME/.local/share/nvim
 mkdir -p $HOME/.local/share/nvim/vscode-cpptools
 pushd $HOME/.local/share/nvim/vscode-cpptools

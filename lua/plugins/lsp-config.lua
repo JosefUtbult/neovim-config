@@ -7,11 +7,10 @@ return {
 			"hrsh7th/cmp-nvim-lsp",
 		},
 		config = function()
-			local lspconfig = require("lspconfig")
 			local configs = require("utils.lsp_configs")
 
 			for server_name, opts in pairs(configs) do
-				lspconfig[server_name].setup(opts)
+				vim.lsp.config(server_name, opts)
 			end
 		end,
 	},
