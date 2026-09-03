@@ -6,7 +6,6 @@ local capabilities = require("cmp_nvim_lsp").default_capabilities()
 local default_servers = {
 	"lua_ls",
 	"bashls",
-	"cmake",
 	"cssls",
 	"html",
 	"dockerls",
@@ -49,22 +48,14 @@ configs["rust_analyzer"] = {
 }
 
 -- Clangd has some issue with inline text...
-if os.getenv("CLAVIA") == "true" then
-	configs["clangd"] = {
-		cmd = {"/opt/clang/bin/clangd"},
-		capabilities = capabilities,
-		on_attach = server_attach.on_attach,
-		inlay_hints = { enabled = true },
-		document_highlight = { enabled = true },
-	}
-else
-	configs["clangd"] = {
-		capabilities = capabilities,
-		on_attach = server_attach.on_attach,
-		inlay_hints = { enabled = false },
-		document_highlight = { enabled = true },
-	}
-end
+-- It should also use the custom clang installed by the install script
+configs["clangd"] = {
+	cmd = {"/opt/clang/bin/clangd"},
+	capabilities = capabilities,
+	on_attach = server_attach.on_attach,
+	inlay_hints = { enabled = true },
+	document_highlight = { enabled = true },
+}
 
 
 return configs

@@ -5,6 +5,8 @@ local ignore_inline_text = {
 }
 
 function M.on_attach(client, bufnr)
+	print("Attaching " .. client.name)
+
 	vim.keymap.set("n", "K", vim.lsp.buf.hover, { buffer = bufnr, desc = "Show context menu" })
 	vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, { buffer = bufnr, desc = "Show code actions" })
 	vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, {

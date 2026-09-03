@@ -12,7 +12,9 @@
 - Codespell for spelling code using Null-ls
 - FZY for fuzzy finding
 - Fd-find for finding executables for the DAP
-```bas
+- Cargo to build tree sitter
+
+```bash
 sudo apt install -y git ripgrep unzip gcc npm python3-venv cppcheck cpplint markdown codespell fzy fd-find
 ```
 
@@ -20,6 +22,7 @@ You will also need to install some python plugins
 ```bash
 pip install --break-system-packages notebook nbclassic jupyter-console jupyterthemes
 ```
+
 ## Reinstall Firefox (Ubuntu only)
 
 From [this guide](https://www.omgubuntu.co.uk/2022/04/how-to-install-firefox-deb-apt-ubuntu-22-04)

@@ -1,21 +1,19 @@
 return {
 	{
-		"williamboman/mason.nvim",
-		config = function(opts)
-			require('mason').setup(opts)
-		end
+		"mason-org/mason.nvim",
+		opts = {},
 	},
+
 	{
-		"williamboman/mason-lspconfig.nvim",
+		"mason-org/mason-lspconfig.nvim",
 		dependencies = {
-			"williamboman/mason.nvim",
+			"mason-org/mason.nvim",
+			"neovim/nvim-lspconfig",
 		},
 		opts = {
-			automatic_installation = true,
 			ensure_installed = {
 				"lua_ls",
 				"bashls",
-				"cmake",
 				"cssls",
 				"html",
 				"dockerls",
@@ -28,45 +26,43 @@ return {
 				"lemminx",
 				"arduino_language_server",
 			},
-			config = function(opts)
-				require('mason-lspconfig').setup(opts)
-			end
+
+			automatic_enable = true,
 		},
-		{
-			"jay-babu/mason-null-ls.nvim",
-			dependencies = {
-				"williamboman/mason.nvim",
-				"nvimtools/none-ls.nvim",
-			},
-			opts = {
-				automatic_installation = true,
-				ensure_installed = {
-					"clangd",
-					"stylua",
-					"checkmake",
-					"cppcheck",
-					"hadolint",
-					"black",
-					"isort",
-					"codespell",
-					"spell",
-					"rust-analyzer"
-				},
-			}
+	},
+
+	{
+		"jay-babu/mason-null-ls.nvim",
+		dependencies = {
+			"mason-org/mason.nvim",
+			"nvimtools/none-ls.nvim",
 		},
-		{
-			"jay-babu/mason-nvim-dap.nvim",
-			enabled = false,
-			dependencies = {
-				"williamboman/mason.nvim",
-				"mfussenegger/nvim-dap",
+		opts = {
+			automatic_installation = true,
+
+			ensure_installed = {
+				"stylua",
+				"checkmake",
+				"hadolint",
+				"black",
+				"isort",
+				"codespell",
 			},
-			opts = {
-				ensure_installed = {
-					"codelldb",
-					"python",
-				}
-			}
-		}
-	}
+		},
+	},
+
+	{
+		"jay-babu/mason-nvim-dap.nvim",
+		enabled = false,
+		dependencies = {
+			"mason-org/mason.nvim",
+			"mfussenegger/nvim-dap",
+		},
+		opts = {
+			ensure_installed = {
+				"codelldb",
+				"python",
+			},
+		},
+	},
 }
