@@ -18,6 +18,7 @@ return {
 				"vimdoc",
 				"python",
 				"bash",
+				"yaml"
 			})
 
 			vim.api.nvim_create_autocmd("FileType", {

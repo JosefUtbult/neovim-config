@@ -25,6 +25,7 @@ return {
 				"yamlls",
 				"lemminx",
 				"arduino_language_server",
+				"yamlls"
 			},
 
 			automatic_enable = true,
