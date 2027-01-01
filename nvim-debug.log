@@ -1,0 +1,1696 @@
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 80: vim/tty:37>
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 80: vim/tty:37>
+
+sourcing "/usr/share/nvim/runtime/ftplugin.vim"
+finished sourcing /usr/share/nvim/runtime/ftplugin.vim
+sourcing "/usr/share/nvim/runtime/indent.vim"
+finished sourcing /usr/share/nvim/runtime/indent.vim
+could not source "/home/jutb/.config/kdedefaults/nvim/sysinit.vim"
+sourcing "/etc/xdg/nvim/sysinit.vim"
+line 1: sourcing "/usr/share/nvim/archlinux.lua"
+finished sourcing /usr/share/nvim/archlinux.lua
+continuing in /etc/xdg/nvim/sysinit.vim
+finished sourcing /etc/xdg/nvim/sysinit.vim
+sourcing "/home/jutb/.config/nvim/init.lua"
+Reading spell file "/usr/share/nvim/runtime/spell/en.utf-8.spl"
+Reading spell file "/home/jutb/.config/nvim/spell/en.utf-8.add.spl"
+Reading spell file "/home/jutb/.local/share/nvim/site/spell/en.utf-8.add.spl"
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/filetype.lua"
+line 0: sourcing "nvim_exec2() called at /usr/share/nvim/runtime/filetype.lua:0"
+not found in runtime path: "ftdetect/*.{vim,lua}"
+finished sourcing nvim_exec2() called at /usr/share/nvim/runtime/filetype.lua:0
+continuing in /usr/share/nvim/runtime/filetype.lua
+finished sourcing /usr/share/nvim/runtime/filetype.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/fzf-lua/plugin/fzf-lua.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/fzf-lua/plugin/fzf-lua.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/fzf-lua/autoload/fzf_lua.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/fzf-lua/autoload/fzf_lua.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+Executing ColorSchemePre Autocommands for "*"
+autocommand <Lua 94: ~/.local/share/nvim/lazy/lazy.nvim/lua/lazy/core/loader.lua:31>
+
+line 0: sourcing "/home/jutb/.local/share/nvim/lazy/catppuccin/colors/catppuccin.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/catppuccin/colors/catppuccin.lua
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+not found in runtime path: "lua/lualine/components/overseer.lua"
+not found in runtime path: "lua/lualine/components/overseer/init.lua"
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+--- Autocommands ---
+lualine  BufEnter
+    *         lua require'lualine.components.branch.git_branch'.find_git_dir()
+	Last set from ~/.local/share/nvim/lazy/lualine.nvim/lua/lualine/utils/utils.lua line 98
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+--- Autocommands ---
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/vim-surround/plugin/surround.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/vim-surround/plugin/surround.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/plenary.nvim/plugin/plenary.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/plenary.nvim/plugin/plenary.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/vim-commentary/plugin/commentary.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/vim-commentary/plugin/commentary.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/vim-tmux-navigator/plugin/tmux_navigator.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/vim-tmux-navigator/plugin/tmux_navigator.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/indent-o-matic/plugin/indent-o-matic.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/indent-o-matic/plugin/indent-o-matic.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/log-highlight.nvim/ftdetect/log.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/log-highlight.nvim/ftdetect/log.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-web-devicons/plugin/nvim-web-devicons.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-web-devicons/plugin/nvim-web-devicons.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/telescope.nvim/plugin/telescope.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/telescope.nvim/plugin/telescope.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-lspconfig/plugin/lspconfig.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-lspconfig/plugin/lspconfig.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/auto-pairs/plugin/autopairs.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/auto-pairs/plugin/autopairs.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/mkdir.nvim/plugin/mkdir.lua"
+line 0: sourcing "nvim_exec2() called at /home/jutb/.local/share/nvim/lazy/mkdir.nvim/plugin/mkdir.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.local/share/nvim/lazy/mkdir.nvim/plugin/mkdir.lua:0
+continuing in /home/jutb/.local/share/nvim/lazy/mkdir.nvim/plugin/mkdir.lua
+finished sourcing /home/jutb/.local/share/nvim/lazy/mkdir.nvim/plugin/mkdir.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/diffview.nvim/plugin/diffview.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/diffview.nvim/plugin/diffview.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/neogit/plugin/neogit.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/neogit/plugin/neogit.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-gdb/plugin/nvimgdb.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-gdb/plugin/nvimgdb.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-treesitter/plugin/filetypes.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-treesitter/plugin/filetypes.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-treesitter/plugin/nvim-treesitter.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-treesitter/plugin/nvim-treesitter.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-treesitter/plugin/query_predicates.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-treesitter/plugin/query_predicates.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/autoread.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/autoread.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/dir.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/dir.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/editorconfig.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/editorconfig.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/gzip.vim"
+finished sourcing /usr/share/nvim/runtime/plugin/gzip.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/man.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/man.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/matchit.vim"
+not found in 'packpath': "pack/*/start/matchit"
+line 3: sourcing "/usr/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim"
+finished sourcing /usr/share/nvim/runtime/pack/dist/opt/matchit/plugin/matchit.vim
+continuing in /usr/share/nvim/runtime/plugin/matchit.vim
+finished sourcing /usr/share/nvim/runtime/plugin/matchit.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/matchparen.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/matchparen.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/net.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/net.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/netrwPlugin.vim"
+not found in 'packpath': "pack/*/start/netrw"
+line 7: sourcing "/usr/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim"
+finished sourcing /usr/share/nvim/runtime/pack/dist/opt/netrw/plugin/netrwPlugin.vim
+continuing in /usr/share/nvim/runtime/plugin/netrwPlugin.vim
+finished sourcing /usr/share/nvim/runtime/plugin/netrwPlugin.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/osc52.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/osc52.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/rplugin.vim"
+finished sourcing /usr/share/nvim/runtime/plugin/rplugin.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/shada.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/shada.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/spellfile.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/spellfile.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/tarPlugin.vim"
+finished sourcing /usr/share/nvim/runtime/plugin/tarPlugin.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/tutor.vim"
+finished sourcing /usr/share/nvim/runtime/plugin/tutor.vim
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/usr/share/nvim/runtime/plugin/zip.lua"
+finished sourcing /usr/share/nvim/runtime/plugin/zip.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/indent-blankline.nvim/after/plugin/commands.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/indent-blankline.nvim/after/plugin/commands.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+line 0: sourcing "nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-nvim-lsp/after/plugin/cmp_nvim_lsp.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-nvim-lsp/after/plugin/cmp_nvim_lsp.lua
+continuing in nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+finished sourcing nvim_exec2() called at /home/jutb/.config/nvim/init.lua:0
+continuing in /home/jutb/.config/nvim/init.lua
+Executing User Autocommands for "LazyDone"
+autocommand <Lua 93: ~/.local/share/nvim/lazy/lazy.nvim/lua/lazy/core/util.lua:183>
+
+finished sourcing /home/jutb/.config/nvim/init.lua
+sourcing "/usr/share/nvim/runtime/filetype.lua"
+finished sourcing /usr/share/nvim/runtime/filetype.lua
+sourcing "/usr/share/nvim/runtime/syntax/syntax.vim"
+line 20: sourcing "/usr/share/nvim/runtime/syntax/synload.vim"
+finished sourcing /usr/share/nvim/runtime/syntax/synload.vim
+continuing in /usr/share/nvim/runtime/syntax/syntax.vim
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+finished sourcing /usr/share/nvim/runtime/syntax/syntax.vim
+Reading ShaDa file "/home/jutb/.local/state/nvim/shada/main.shada" info marks oldfiles
+Executing BufWinEnter Autocommands for "*"
+autocommand :call autopairs#AutoPairsTryInit()
+
+line 0: sourcing "/home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs.vim"
+line 26: sourcing "/home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Variables.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Variables.vim
+continuing in /home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs.vim
+finished sourcing /home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs.vim
+continuing in BufWinEnter Autocommands for "*"
+line 14: sourcing "/home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Keybinds.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Keybinds.vim
+continuing in autopairs#AutoPairsInit
+line 2: sourcing "/home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Strings.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Strings.vim
+continuing in autopairs#Keybinds#mapPairKeybinds
+Executing BufWinEnter Autocommands for "*"
+autocommand <Lua 297: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing BufWinEnter Autocommands for "*"
+autocommand <Lua 343: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:53>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 177: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 328: /usr/share/nvim/runtime/plugin/dir.lua:60>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 83: vim/_core/defaults:832>
+
+Executing VimEnter Autocommands for "*"
+autocommand call autopairs#Compat#visualMulti()
+
+line 0: sourcing "/home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Compat.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/auto-pairs/autoload/autopairs/Compat.vim
+continuing in VimEnter Autocommands for "*"
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 192: ~/.local/share/nvim/lazy/exrc.nvim/lua/exrc/init.lua:81>
+
+Loading exrc "/home/jutb/Projects/midi_mastery/command_file/.nvim/config.lua"
+line 0: sourcing "/home/jutb/Projects/midi_mastery/command_file/.nvim/config.lua"
+Executing FileType Autocommands for "*"
+autocommand <Lua 198: /usr/share/nvim/runtime/lua/vim/lsp.lua:658>
+
+finished sourcing /home/jutb/Projects/midi_mastery/command_file/.nvim/config.lua
+continuing in VimEnter Autocommands for "*"
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 294: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/init.lua:98>
+
+Executing VimEnter Autocommands for "*"
+autocommand <Lua 329: /usr/share/nvim/runtime/plugin/dir.lua:70>
+
+Executing VimEnter Autocommands for "*"
+autocommand sil call s:VimEnter(expand("<amatch>"))
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 32: ~/.local/share/nvim/lazy/lazy.nvim/lua/lazy/core/config.lua:327>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 353: /usr/share/nvim/runtime/plugin/osc52.lua:8>
+
+Executing UIEnter Autocommands for "*"
+autocommand <Lua 442: ~/.local/share/nvim/lazy/lazy.nvim/lua/lazy/core/util.lua:189>
+
+Executing SafeState Autocommands for "*"
+autocommand <Lua 444: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:54>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing User Autocommands for "VeryLazy"
+autocommand <Lua 92: ~/.local/share/nvim/lazy/lazy.nvim/lua/lazy/core/config.lua:338>
+
+Executing User Autocommands for "VeryLazy"
+autocommand <Lua 120: ~/.local/share/nvim/lazy/lazy.nvim/lua/lazy/core/handler/event.lua:72>
+
+line 0: sourcing "nvim_exec2() called at User Autocommands for "VeryLazy":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/which-key.nvim/plugin/which-key.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/which-key.nvim/plugin/which-key.lua
+continuing in nvim_exec2() called at User Autocommands for "VeryLazy":0
+finished sourcing nvim_exec2() called at User Autocommands for "VeryLazy":0
+continuing in User Autocommands for "VeryLazy"
+line 0: sourcing "nvim_exec2() called at User Autocommands for "VeryLazy":0"
+finished sourcing nvim_exec2() called at User Autocommands for "VeryLazy":0
+continuing in User Autocommands for "VeryLazy"
+line 0: sourcing "nvim_exec2() called at User Autocommands for "VeryLazy":0"
+finished sourcing nvim_exec2() called at User Autocommands for "VeryLazy":0
+continuing in User Autocommands for "VeryLazy"
+
+
+--- Terminal info --- {{{
+&term: tmux-256color
+using terminfo database
+
+Boolean capabilities:
+  back_color_erase: false
+  truecolor ('Tc'): false
+  RGB: false
+  extended underline ('Su'): false
+
+Numeric capabilities: (-1 for unknown)
+  lines: 24
+  columns: 80
+  max_colors: 256
+
+String capabilities:
+  carriage_return                 = ^M
+  change_scroll_region            = ^[[%i%p1%d;%p2%dr
+  clear_screen                    = ^[[H^[[J
+  clr_eol                         = ^[[K
+  clr_eos                         = ^[[J
+  cursor_address                  = ^[[%i%p1%d;%p2%dH
+  cursor_down                     = ^@
+  cursor_invisible                = ^[[?25l
+  cursor_left                     = ^H
+  cursor_home                     = ^[[H
+  cursor_normal                   = ^[[34h^[[?25h
+  cursor_up                       = ^[M
+  cursor_right                    = ^[[C
+  delete_line                     = ^[[M
+  enter_blink_mode                = ^[[5m
+  enter_bold_mode                 = ^[[1m
+  enter_ca_mode                   = ^[[?1049h
+  enter_dim_mode                  = ^[[2m
+  enter_italics_mode              = ^[[3m
+  enter_reverse_mode              = ^[[7m
+  enter_secure_mode               = ^[[8m
+  enter_standout_mode             = ^[[7m
+  enter_underline_mode            = ^[[4m
+  exit_attribute_mode             = ^[[m^O
+  exit_ca_mode                    = ^[[?1049l
+  from_status_line                = ^G
+  insert_line                     = ^[[L
+  keypad_local                    = ^[[?1l^[>
+  keypad_xmit                     = ^[[?1h^[=
+  parm_delete_line                = ^[[%p1%dM
+  parm_down_cursor                = ^[[%p1%dB
+  parm_insert_line                = ^[[%p1%dL
+  parm_left_cursor                = ^[[%p1%dD
+  parm_right_cursor               = ^[[%p1%dC
+  parm_up_cursor                  = ^[[%p1%dA
+  set_a_background                = ^[[%?%p1%{8}%<%t4%p1%d%e%p1%{16}%<%t10%p1%{8}%-%d%e48;5;%p1%d%;m
+  set_a_foreground                = ^[[%?%p1%{8}%<%t3%p1%d%e%p1%{16}%<%t9%p1%{8}%-%d%e38;5;%p1%d%;m
+  set_attributes                  = ^[[0%?%p6%t;1%;%?%p2%t;4%;%?%p1%p3%|%t;7%;%?%p4%t;5%;%?%p5%t;2%;%?%p7%t;8%;m%?%p9%t^N%e^O%;
+  to_status_line                  = ^[]0;
+  reset_cursor_style (Se)         = ^[[0 q
+  set_cursor_style (Ss)           = ^[[%p1%d q
+  enter_strikethrough_mode (smxx) = ^[[9m
+  set_rgb_foreground (setrgbf)    = ^[[38;2;%p1%d;%p2%d;%p3%dm
+  set_rgb_background (setrgbb)    = ^[[48;2;%p1%d;%p2%d;%p3%dm
+  set_cursor_color (Cs)           = ^[]12;%p1%s^G
+  reset_cursor_color (Cr)         = ^[]112^G
+  set_underline_style (Smulx)     = ^[[4:%p1%dm
+  key_backspace                   = ^?
+  key_btab                        = ^[[Z
+  key_dc                          = ^[[3~, key_sdc = ^[[3;2~
+  key_end                         = ^[[4~, key_send = ^[[1;2F
+  key_home                        = ^[[1~, key_shome = ^[[1;2H
+  key_ic                          = ^[[2~, key_sic = ^[[2;2~
+  key_npage                       = ^[[6~
+  key_ppage                       = ^[[5~
+  key_left                        = ^[OD, key_sleft = ^[[1;2D
+  key_right                       = ^[OC, key_sright = ^[[1;2C
+  key_f1                          = ^[OP
+  key_f2                          = ^[OQ
+  key_f3                          = ^[OR
+  key_f4                          = ^[OS
+  key_f5                          = ^[[15~
+  key_f6                          = ^[[17~
+  key_f7                          = ^[[18~
+  key_f8                          = ^[[19~
+  key_f9                          = ^[[20~
+  key_f10                         = ^[[21~
+  key_f11                         = ^[[23~
+  key_f12                         = ^[[24~
+  key_f13                         = ^[[1;2P
+  key_f14                         = ^[[1;2Q
+  key_f15                         = ^[[1;2R
+  key_f16                         = ^[[1;2S
+  key_f17                         = ^[[15;2~
+  key_f18                         = ^[[17;2~
+  key_f19                         = ^[[18;2~
+  key_f20                         = ^[[19;2~
+  key_f21                         = ^[[20;2~
+  key_f22                         = ^[[21;2~
+  key_f23                         = ^[[23;2~
+  key_f24                         = ^[[24;2~
+  key_f25                         = ^[[1;5P
+  key_f26                         = ^[[1;5Q
+  key_f27                         = ^[[1;5R
+  key_f28                         = ^[[1;5S
+  key_f29                         = ^[[15;5~
+  key_f30                         = ^[[17;5~
+  key_f31                         = ^[[18;5~
+  key_f32                         = ^[[19;5~
+  key_f33                         = ^[[20;5~
+  key_f34                         = ^[[21;5~
+  key_f35                         = ^[[23;5~
+  key_f36                         = ^[[24;5~
+  key_f37                         = ^[[1;6P
+  key_f38                         = ^[[1;6Q
+  key_f39                         = ^[[1;6R
+  key_f40                         = ^[[1;6S
+  key_f41                         = ^[[15;6~
+  key_f42                         = ^[[17;6~
+  key_f43                         = ^[[18;6~
+  key_f44                         = ^[[19;6~
+  key_f45                         = ^[[20;6~
+  key_f46                         = ^[[21;6~
+  key_f47                         = ^[[23;6~
+  key_f48                         = ^[[24;6~
+  key_f49                         = ^[[1;3P
+  key_f50                         = ^[[1;3Q
+  key_f51                         = ^[[1;3R
+  key_f52                         = ^[[1;3S
+  key_f53                         = ^[[15;3~
+  key_f54                         = ^[[17;3~
+  key_f55                         = ^[[18;3~
+  key_f56                         = ^[[19;3~
+  key_f57                         = ^[[20;3~
+  key_f58                         = ^[[21;3~
+  key_f59                         = ^[[23;3~
+  key_f60                         = ^[[24;3~
+  key_f61                         = ^[[1;4P
+  key_f62                         = ^[[1;4Q
+  key_f63                         = ^[[1;4R
+}}}
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 80: vim/tty:37>
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 85: vim/tty:37>
+
+Executing TermResponse Autocommands for "*"
+autocommand <Lua 83: /usr/share/nvim/runtime/plugin/osc52.lua:39>
+
+Executing OptionSet Autocommands for "runtimepath"
+autocommand <Lua 191: /usr/share/nvim/runtime/lua/vim/treesitter/query.lua:361>
+
+Executing OptionSet Autocommands for "runtimepath"
+autocommand <Lua 191: /usr/share/nvim/runtime/lua/vim/treesitter/query.lua:361>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-tree.lua/plugin/nvim-tree.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-tree.lua/plugin/nvim-tree.lua
+continuing in nvim_exec2()
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:93>
+
+
+Executing BufNew Autocommands for "*"
+autocommand <Lua 446: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:135>
+
+Executing FileType Autocommands for "*"
+autocommand call s:LoadFTPlugin()
+
+not found in runtime path: "ftplugin/NvimTree[.]{vim,lua} ftplugin/NvimTree_*.{vim,lua} ftplugin/NvimTree/*.{vim,lua}"
+Executing FileType Autocommands for "*"
+autocommand call s:LoadIndent()
+
+not found in runtime path: "indent/NvimTree[.]{vim,lua}"
+Executing FileType Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 154: ~/.local/share/nvim/lazy/none-ls.nvim/lua/null-ls/init.lua:47>
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 198: /usr/share/nvim/runtime/lua/vim/lsp.lua:658>
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 290: ~/.config/nvim/lua/plugins/treesitter.lua:25>
+
+not found in runtime path: "parser/nvimtree.*"
+Executing FileType Autocommands for "*"
+autocommand <Lua 300: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+Executing BufFilePost Autocommands for "*"
+autocommand <Lua 319: /usr/share/nvim/runtime/lua/nvim/autoread.lua:170>
+
+Executing BufFilePost Autocommands for "*"
+autocommand <Lua 332: /usr/share/nvim/runtime/plugin/editorconfig.lua:4>
+
+Executing WinLeave Autocommands for "*"
+autocommand <Lua 344: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing WinEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing WinEnter Autocommands for "*"
+autocommand let s:tmux_is_last_pane = 0
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 178: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 339: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing BufLeave Autocommands for "*"
+autocommand <Lua 345: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing BufLeave Autocommands for "*"
+autocommand if &ft != "netrw"|let w:netrw_prvfile= expand("%:p")|endif
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 177: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 328: /usr/share/nvim/runtime/plugin/dir.lua:60>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 447: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:145>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 476: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:78>
+
+Executing BufEnter Autocommands for "NvimTree_*"
+autocommand <Lua 462: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:152>
+
+Executing BufWinEnter Autocommands for "*"
+autocommand :call autopairs#AutoPairsTryInit()
+
+Executing BufWinEnter Autocommands for "*"
+autocommand <Lua 297: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing BufWinEnter Autocommands for "*"
+autocommand <Lua 343: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:53>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing CursorMoved Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 295: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 337: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing TextChanged Autocommands for "*"
+autocommand <Lua 301: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing TextChanged Autocommands for "*"
+autocommand <Lua 341: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing WinScrolled Autocommands for "*"
+autocommand <Lua 310: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:40>
+
+Executing WinScrolled Autocommands for "*"
+autocommand <Lua 340: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing SafeState Autocommands for "*"
+autocommand <Lua 449: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:54>
+
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:93>
+
+
+Executing BufLeave Autocommands for "*"
+autocommand <Lua 345: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing BufLeave Autocommands for "*"
+autocommand if &ft != "netrw"|let w:netrw_prvfile= expand("%:p")|endif
+
+Executing WinLeave Autocommands for "*"
+autocommand <Lua 344: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing WinEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing WinEnter Autocommands for "*"
+autocommand let s:tmux_is_last_pane = 0
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 178: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 339: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 177: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 328: /usr/share/nvim/runtime/plugin/dir.lua:60>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 447: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:145>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 476: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:78>
+
+Executing WinClosed Autocommands for "*"
+autocommand <Lua 474: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:137>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 320: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 463: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:129>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 321: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufWipeout Autocommands for "NvimTree_*"
+autocommand <Lua 477: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:15>
+
+Executing BufWipeout Autocommands for "<buffer=2>"
+autocommand <Lua 265: /usr/share/nvim/runtime/lua/vim/diagnostic/_store.lua:18>
+
+auto-removing autocommand: BufWipeout <buffer=2>
+Executing CursorMoved Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 295: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 337: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing WinScrolled Autocommands for "*"
+autocommand <Lua 310: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:40>
+
+Executing WinScrolled Autocommands for "*"
+autocommand <Lua 340: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing BufNew Autocommands for "*"
+autocommand <Lua 446: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:135>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing BufNew Autocommands for "*"
+autocommand <Lua 446: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:135>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing BufNew Autocommands for "*"
+autocommand <Lua 446: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:135>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing BufNew Autocommands for "*"
+autocommand <Lua 446: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:135>
+
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+sourcing "nvim_exec2()"
+finished sourcing nvim_exec2()
+Executing BufLeave Autocommands for "*"
+autocommand <Lua 345: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing BufLeave Autocommands for "*"
+autocommand if &ft != "netrw"|let w:netrw_prvfile= expand("%:p")|endif
+
+Executing WinLeave Autocommands for "*"
+autocommand <Lua 344: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing WinEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing WinEnter Autocommands for "*"
+autocommand let s:tmux_is_last_pane = 0
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 178: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 339: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 177: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 328: /usr/share/nvim/runtime/plugin/dir.lua:60>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 447: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:145>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 476: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:78>
+
+Executing OptionSet Autocommands for "tabstop"
+autocommand <Lua 306: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:33>
+
+Executing OptionSet Autocommands for "tabstop"
+autocommand <Lua 306: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:33>
+
+Executing FileType Autocommands for "*"
+autocommand call s:LoadFTPlugin()
+
+line 20: sourcing "/home/jutb/.local/share/nvim/lazy/telescope.nvim/ftplugin/TelescopePrompt.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/telescope.nvim/ftplugin/TelescopePrompt.lua
+continuing in <SNR>3_LoadFTPlugin
+Executing FileType Autocommands for "*"
+autocommand call s:LoadIndent()
+
+not found in runtime path: "indent/TelescopePrompt[.]{vim,lua}"
+Executing FileType Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 154: ~/.local/share/nvim/lazy/none-ls.nvim/lua/null-ls/init.lua:47>
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 198: /usr/share/nvim/runtime/lua/vim/lsp.lua:658>
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 290: ~/.config/nvim/lua/plugins/treesitter.lua:25>
+
+not found in runtime path: "parser/telescopeprompt.*"
+Executing FileType Autocommands for "*"
+autocommand <Lua 300: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+Executing FileType Autocommands for "*"
+autocommand call s:LoadFTPlugin()
+
+line 20: sourcing "/home/jutb/.local/share/nvim/lazy/telescope.nvim/ftplugin/TelescopeResults.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/telescope.nvim/ftplugin/TelescopeResults.lua
+continuing in <SNR>3_LoadFTPlugin
+Executing FileType Autocommands for "*"
+autocommand call s:LoadIndent()
+
+not found in runtime path: "indent/TelescopeResults[.]{vim,lua}"
+Executing FileType Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 154: ~/.local/share/nvim/lazy/none-ls.nvim/lua/null-ls/init.lua:47>
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 198: /usr/share/nvim/runtime/lua/vim/lsp.lua:658>
+
+Executing FileType Autocommands for "*"
+autocommand <Lua 290: ~/.config/nvim/lua/plugins/treesitter.lua:25>
+
+not found in runtime path: "parser/telescoperesults.*"
+Executing FileType Autocommands for "*"
+autocommand <Lua 300: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing FileType Autocommands for "*"
+autocommand if !exists('b:ts_highlight') | 0verbose exe "set syntax=" . expand("<amatch>") | endif
+
+Executing CursorMoved Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 295: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 337: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing TextChanged Autocommands for "*"
+autocommand <Lua 301: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing TextChanged Autocommands for "*"
+autocommand <Lua 341: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing InsertEnter Autocommands for "*"
+autocommand <Lua 438: ~/.local/share/nvim/lazy/cmp-nvim-lsp/lua/cmp_nvim_lsp/init.lua:97>
+
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-buffer/after/plugin/cmp_buffer.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-buffer/after/plugin/cmp_buffer.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-path/after/plugin/cmp_path.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-path/after/plugin/cmp_path.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-cmdline/after/plugin/cmp_cmdline.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-cmdline/after/plugin/cmp_cmdline.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-nvim-lua/after/plugin/cmp_nvim_lua.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-nvim-lua/after/plugin/cmp_nvim_lua.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp_luasnip/after/plugin/cmp_luasnip.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp_luasnip/after/plugin/cmp_luasnip.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/LuaSnip/plugin/luasnip.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/LuaSnip/plugin/luasnip.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/LuaSnip/plugin/luasnip.vim"
+finished sourcing /home/jutb/.local/share/nvim/lazy/LuaSnip/plugin/luasnip.vim
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-zsh/after/plugin/cmp_zsh.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-zsh/after/plugin/cmp_zsh.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/cmp-latex-symbols/after/plugin/cmp_latex.lua"
+finished sourcing /home/jutb/.local/share/nvim/lazy/cmp-latex-symbols/after/plugin/cmp_latex.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+line 1: sourcing "/home/jutb/.local/share/nvim/lazy/nvim-cmp/plugin/cmp.lua"
+line 0: sourcing "nvim_exec2() called at /home/jutb/.local/share/nvim/lazy/nvim-cmp/plugin/cmp.lua:0"
+finished sourcing nvim_exec2() called at /home/jutb/.local/share/nvim/lazy/nvim-cmp/plugin/cmp.lua:0
+continuing in /home/jutb/.local/share/nvim/lazy/nvim-cmp/plugin/cmp.lua
+finished sourcing /home/jutb/.local/share/nvim/lazy/nvim-cmp/plugin/cmp.lua
+continuing in nvim_exec2() called at InsertEnter Autocommands for "*":0
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+line 0: sourcing "nvim_exec2() called at InsertEnter Autocommands for "*":0"
+finished sourcing nvim_exec2() called at InsertEnter Autocommands for "*":0
+continuing in InsertEnter Autocommands for "*"
+not found in runtime path: "package.jsonc"
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:93>
+-- INSERT --
+Executing CursorMovedI Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing CursorMovedI Autocommands for "*"
+autocommand <Lua 296: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing CursorMovedI Autocommands for "*"
+autocommand <Lua 338: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing CursorMovedI Autocommands for "*"
+autocommand <Lua 292: ~/.local/share/nvim/lazy/nvim-cmp/lua/cmp/utils/autocmd.lua:13>
+-- INSERT --
+Executing User Autocommands for "LuasnipSnippetsAdded"
+autocommand <Lua 168: ~/.local/share/nvim/lazy/cmp_luasnip/after/plugin/cmp_luasnip.lua:15>
+-- INSERT --
+Executing WinScrolled Autocommands for "*"
+autocommand <Lua 310: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:40>
+
+Executing WinScrolled Autocommands for "*"
+autocommand <Lua 340: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+-- INSERT --
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:93>
+
+Executing InsertLeave Autocommands for "*"
+autocommand <Lua 155: ~/.local/share/nvim/lazy/none-ls.nvim/lua/null-ls/init.lua:53>
+
+Executing InsertLeave Autocommands for "*"
+autocommand <Lua 312: ~/.local/share/nvim/lazy/nvim-cmp/lua/cmp/utils/autocmd.lua:13>
+
+Executing InsertLeave Autocommands for "*"
+autocommand <Lua 160: ~/.local/share/nvim/lazy/LuaSnip/lua/luasnip/config.lua:104>
+
+Executing CursorMoved Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 295: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 337: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing WinClosed Autocommands for "*"
+autocommand <Lua 474: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:137>
+
+Executing WinClosed Autocommands for "<buffer=3>"
+autocommand :lua require('plenary.window').try_close(1004, true)
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 320: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 463: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:129>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 321: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 503: ~/.local/share/nvim/lazy/LuaSnip/lua/luasnip/config.lua:120>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 320: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 463: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:129>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 321: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 503: ~/.local/share/nvim/lazy/LuaSnip/lua/luasnip/config.lua:120>
+
+auto-removing autocommand: BufDelete <buffer=3>
+auto-removing autocommand: BufDelete <buffer=3>
+Executing WinClosed Autocommands for "*"
+autocommand <Lua 474: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:137>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 320: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 463: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:129>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 321: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 503: ~/.local/share/nvim/lazy/LuaSnip/lua/luasnip/config.lua:120>
+
+Executing BufLeave Autocommands for "*"
+autocommand <Lua 345: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing BufLeave Autocommands for "*"
+autocommand if &ft != "netrw"|let w:netrw_prvfile= expand("%:p")|endif
+
+Executing WinLeave Autocommands for "*"
+autocommand <Lua 344: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:58>
+
+Executing WinClosed Autocommands for "*"
+autocommand <Lua 474: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:137>
+
+Executing WinClosed Autocommands for "<buffer=5>"
+autocommand :lua require('plenary.window').try_close(1006, true)
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 320: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 463: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:129>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 321: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufWipeout Autocommands for "*"
+autocommand <Lua 503: ~/.local/share/nvim/lazy/LuaSnip/lua/luasnip/config.lua:120>
+
+auto-removing autocommand: BufDelete <buffer=5>
+auto-removing autocommand: BufDelete <buffer=5>
+auto-removing autocommand: VimResized <buffer=5>
+Executing WinEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing WinEnter Autocommands for "*"
+autocommand let s:tmux_is_last_pane = 0
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 178: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing WinEnter Autocommands for "*"
+autocommand <Lua 339: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing BufEnter Autocommands for "*"
+autocommand lua require'lualine.components.branch.git_branch'.find_git_dir()
+
+autocommand lua require'lualine.components.diff.git_diff'.update_diff_args()
+
+Executing BufEnter Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 177: ~/.local/share/nvim/lazy/trouble.nvim/lua/trouble/view/main.lua:16>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 328: /usr/share/nvim/runtime/plugin/dir.lua:60>
+
+Executing BufEnter Autocommands for "*"
+autocommand sil call s:LocalBrowse(expand("<amatch>"))
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 447: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:145>
+
+Executing BufEnter Autocommands for "*"
+autocommand <Lua 476: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/autocmd.lua:78>
+
+Executing CursorMoved Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 295: ~/.local/share/nvim/lazy/indent-blankline.nvim/lua/ibl/autocmds.lua:26>
+
+Executing CursorMoved Autocommands for "*"
+autocommand <Lua 337: /usr/share/nvim/runtime/lua/nvim/matchparen.lua:49>
+
+Executing ModeChanged Autocommands for "*"
+autocommand call v:lua.require'lualine'.refresh({'kind': 'tabpage', 'place': ['statusline'], 'trigger': 'autocmd'})
+
+Executing ModeChanged Autocommands for "*"
+autocommand <Lua 143: ~/.local/share/nvim/lazy/which-key.nvim/lua/which-key/state.lua:93>
+
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 320: /usr/share/nvim/runtime/lua/nvim/autoread.lua:175>
+
+Executing BufUnload Autocommands for "*"
+autocommand <Lua 463: ~/.local/share/nvim/lazy/nvim-tree.lua/lua/nvim-tree/explorer/init.lua:129>
+
+Executing VimLeavePre Autocommands for "*"
+autocommand <Lua 229: ~/.local/share/nvim/lazy/mason.nvim/lua/mason/init.lua:9>
+
+autocommand <Lua 147: /usr/share/nvim/runtime/lua/vim/lsp.lua:1180>
+
+autocommand <Lua 200: ~/.local/share/nvim/lazy/diffview.nvim/lua/diffview/logger.lua:131>
+
+Executing VimLeavePre Autocommands for "*"
+autocommand <Lua 322: /usr/share/nvim/runtime/lua/nvim/autoread.lua:180>
+
+Executing VimLeavePre Autocommands for "*"
+autocommand <Lua 548: ~/.local/share/nvim/lazy/nvim-cmp/lua/cmp/utils/async.lua:17>
+
+Writing ShaDa file "/home/jutb/.local/state/nvim/shada/main.shada"
+Executing VimLeave Autocommands for "*"
+autocommand <Lua 135: ~/.local/share/nvim/lazy/nvim-possession/lua/nvim-possession/init.lua:232>
+
+Executing UILeave Autocommands for "*"
+autocommand <Lua 354: /usr/share/nvim/runtime/plugin/osc52.lua:99>

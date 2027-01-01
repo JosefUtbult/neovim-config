@@ -25,7 +25,6 @@ return {
 				"yamlls",
 				"lemminx",
 				"arduino_language_server",
-				"yamlls"
 			},
 
 			automatic_enable = true,
@@ -39,7 +38,10 @@ return {
 			"nvimtools/none-ls.nvim",
 		},
 		opts = {
-			automatic_installation = true,
+			-- Explicitly requested tools already have an installer.
+			automatic_installation = {
+				exclude = { "stylua", "checkmake", "hadolint", "black", "isort", "codespell" },
+			},
 
 			ensure_installed = {
 				"stylua",
